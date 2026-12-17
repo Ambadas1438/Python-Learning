@@ -1,2 +1,2 @@
 # Python-Learning
-kodnest practice pytho assignment and practice
+kodnest practice python assignment and practice
